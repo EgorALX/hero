@@ -1,4 +1,19 @@
+# Готовая игра из архива курса
+/heroes/
+
+# Java и Gradle
+*.class
+*.log
+.gradle/
+build/
+
+# Windows
+Thumbs.db
+Desktop.ini
+
 ### IntelliJ IDEA ###
+.idea/
+*.iml
 out/
 !**/src/main/**/out/
 !**/src/test/**/out/
